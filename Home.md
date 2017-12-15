@@ -4,7 +4,7 @@ This will list the different utilities in this repository and describe them.
 
 ## shaderutils.py
 
-This is a utility to manage cemu transferable shader caches.
+This is a utility to manage cemu transferable shader caches. Thanks to Exzap for providing the insight on the internal shader cache file format.
 
 ### Features
 

@@ -21,10 +21,3 @@ Screenshots:
 ![optimization](https://i.imgur.com/23Du69n.png)
 ![merge 01](https://i.imgur.com/tIpYlxZ.png)
 ![merge 02](https://i.imgur.com/BiRD7hz.png)
-
-Download:
-
-On linux you can just run the .py file, it works in python 2 and 3.
-
-On windows if you don't want to install python you can download executable here.
-

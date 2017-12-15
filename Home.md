@@ -14,7 +14,7 @@ This is a utility to manage cemu transferable shader caches. Thanks to Exzap for
 ### Download:
 
 * On linux you can just run the .py file, it works in python 2 and 3.
-* On windows if you don't want to install python you can download executable [here](https://github.com/nosklo/cemu_utils/releases/)
+* On windows if you don't want to install python you can [download executable here](https://github.com/nosklo/cemu_utils/releases/)
 
 Screenshots:
 ![open shader](https://i.imgur.com/iiCyOjp.png)

@@ -1,13 +1,20 @@
-Welcome to the cemu_utils wiki!
+# Welcome to the cemu_utils wiki!
 
 This will list the different utilities in this repository and describe them.
 
-shaderutils.py
+## shaderutils.py
 
 This is a utility to manage cemu transferable shader caches.
 
+### Features
+
 * optimize: This utility will automatically remove gaps and reorganize the shader caches in contiguous format. The file will be smaller but that probably won't affect game performance since the files are only read on load.
 * merge: Use the merge button to merge two shader caches in one. That way the file will contain the shaders from both files.
+
+### Download:
+
+* On linux you can just run the .py file, it works in python 2 and 3.
+* On windows if you don't want to install python you can download executable here.
 
 Screenshots:
 ![open shader](https://i.imgur.com/iiCyOjp.png)

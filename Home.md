@@ -10,7 +10,7 @@ This is a utility to manage cemu transferable shader caches. Thanks to Exzap for
 
 * optimize: This utility will automatically remove gaps and reorganize the shader caches in contiguous format. The file will be smaller but that probably won't affect game performance since the files are only read on load.
 * merge: Use the merge button to merge two or more shader caches in one. That way the file will contain the unique shaders from both files. Duplicates will be discarded.
-* unpack: The unpack button will unpack all the shaders inside the file to a folder with the same name of the original file. Each file will be a shader cache with exactly one shader. You can then delete the shader files from the folder and "repack" by using the "open" button and choosing all files, or just merge them with any other cache of your choice.
+* unpack: The unpack button will unpack all the shaders inside the file to a folder with the same name of the original file. Each file will be a valid shader cache with exactly one shader. You can then delete the files you don't want from the folder and "repack" by using the "open" button and choosing all remaining files, or just merge them with any other cache of your choice.
   * Remember that unpacking/repacking many shaders can take a while as your OS deals with so many files. Just wait and the processing will be over.
 
 

@@ -6,7 +6,7 @@ This will list the different utilities in this repository and describe them.
 
 This is a utility to manage cemu transferable shader caches. Thanks to Exzap for providing the insight on the internal shader cache file format.
 
-You can see it in action in [This video by BSoD Gaming](https://www.youtube.com/watch?v=eZg6q73ccjI) (Thanks)
+You can see it in action in [this video by BSoD Gaming](https://www.youtube.com/watch?v=eZg6q73ccjI) (Thanks)
 
 ### Features
 

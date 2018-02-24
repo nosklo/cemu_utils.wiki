@@ -17,7 +17,7 @@ This is a tool to automatically update cemu related files. This first version on
 # Installation
 The tool is written in python language, it should work in python v3.5 or above and `aiohttp`. If you have that, just put the .py files in cemu folder and run `upd_cemu.py`.
 
-If you're on windows and don't want to install python and required programming libraries, you can download a pre-made .exe from [here](https://github.com/nosklo/cemu_utils/releases).
+If you're on windows and don't want to install python and required programming libraries, you can **download a windows .exe from [here](https://github.com/nosklo/cemu_utils/releases)**.
 
 # Usage
 The tool is fully automated, all you have to do is run it. Since it calls cemu.exe in the end, you can use upd_cemu instead of cemu.exe every time and guarantee your packs are always up-to-date every launch.

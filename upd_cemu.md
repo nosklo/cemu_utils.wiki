@@ -47,7 +47,7 @@ QHD
 720p ultrawide
 ```
 Next time the tool runs, it will grab only the packs for those resolutions. All non-resolution packs will still be unpacked.
-### The "vault"
+## The "vault"
 The vault is a place to store extra graphic packs that are not in the official community repository. It can also be used when you want to edit a pack to customize it.
 
 By using the vault, those packs will be copied to the `graphicPacks` folder every time you run the tool, so they won't be erased when there is a new release of the packs. 

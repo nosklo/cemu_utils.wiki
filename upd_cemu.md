@@ -94,5 +94,5 @@ Any other command line arguments are forwarded directly to Cemu.exe, so you can 
 * My resolution format is not being detected, how do I make it work?
   * Use the `width x height` format (example: `1920x1080`), that will always be detected.
 * Your .exe has a virus!
-  * It is automatically generated. If you don't want to use it you can download the source and run it directly, or generate a .exe yourself.
+  * That is also not a question. The .exe is automatically generated. If you don't want to use it you can download the source and run it directly, or generate a .exe yourself.
 

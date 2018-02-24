@@ -79,6 +79,11 @@ These are the recognized keys:
 * **extra_params**: You can define extra parameters to be passed to cemu.exe here. Example: `['-nolegacy']`. Default: empty `[]`
 * **fullscreen**: Automatically add the fullscreen flag `-f` when running a game. Default: true
 
+## Command-line parameters:
+* `-c` or `--config`: use this to specify another location for the config file. By default it reads `upd_cemu.json` in the same folder it is in.
+
+Any other command line arguments are forwarded directly to Cemu.exe, so you can use any arguments you would use with cemu.exe here.
+
 # F.A.Q.
 * Does it need admin rights?
   * No. It should run without any specific rights. Just make sure you can write to the folders specified in the config file.

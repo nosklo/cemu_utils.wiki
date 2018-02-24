@@ -4,12 +4,12 @@ This is a tool to automatically update cemu related files. This first version on
 * **Updates your graphic packs** to latest version, so you always have fresh graphic packs.
 * Works fine with **zero configuration**, just drop it on your cemu folder and run
 * Automatically detects your games and only decompresses the packs for those games
-* Can **filter the resolution packs** to only keep some resolutions you choose
+* [Can **filter the resolution packs** to only keep some resolutions you choose](https://github.com/nosklo/cemu_utils/wiki/upd_cemu#filter-resolutions)
 * Can load a special folder (by default named "vault") where you keep your graphic packs that are not in the repository, or that you have edited and want to keep untouched between updates
 * accepts the same parameters as cemu.exe and launches cemu for you
-* You can associate windows `Open with...` dialog for `.rpx`, `.wud` and `.wux` files to `upd_cemu.exe` so that **double-clicking on a game will auto-launch it** on cemu. Also allows creating shortcuts directly to game files and they just work
+* [You can associate windows `Open with...` dialog for `.rpx`, `.wud` and `.wux` files to `upd_cemu.exe`](https://github.com/nosklo/cemu_utils/wiki/upd_cemu#file-association) so that **double-clicking on a game will auto-launch it** on cemu. Also allows creating shortcuts directly to game files and they just work
 * downloads use asynchronous networking and has a graphical cancellable progress bar
-* very configurable with easy to generate json config file, can be easily integrated in other tools
+* very configurable with easy to generate [json config file](https://github.com/nosklo/cemu_utils/wiki/upd_cemu#config-file), can be easily integrated in other tools
 
 # Disclaimer
 **This is beta software**. It is working for me and for many users but please **make backup** of everything, because I cannot guarantee it will work for you. If you find any issues please [send them to the issues page](https://github.com/nosklo/cemu_utils/issues).

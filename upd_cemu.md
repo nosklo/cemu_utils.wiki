@@ -1,5 +1,5 @@
 # upd_cemu
-This is a tool to automatically update cemu related files. This first version only updates the graphic packs, more is planned.
+This is a tool to automatically update cemu related files. This first version only updates the graphic packs, more is planned. 
 ### Features:
 * **Updates your graphic packs** to latest version, so you always have fresh graphic packs.
 * Works fine with **zero configuration**, just drop it on your cemu folder and run
@@ -10,6 +10,9 @@ This is a tool to automatically update cemu related files. This first version on
 * [You can associate windows `Open with...` dialog for `.rpx`, `.wud` and `.wux` files to `upd_cemu.exe`](https://github.com/nosklo/cemu_utils/wiki/upd_cemu#file-association) so that **double-clicking on a game will auto-launch it** on cemu. Also allows creating shortcuts directly to game files and they just work
 * downloads use asynchronous networking and has a graphical cancellable progress bar
 * very configurable with easy to generate [json config file](https://github.com/nosklo/cemu_utils/wiki/upd_cemu#config-file), can be easily integrated in other tools
+
+### Videos
+[Here's a video by BSoD Gaming](https://www.youtube.com/watch?v=e2_DcSTTb7E&feature=youtu.be) that shows installation and usage of the tool.
 
 # Disclaimer
 **This is beta software**. It is working for me and for many users but please **make backup** of everything, because I cannot guarantee it will work for you. If you find any issues please [send them to the issues page](https://github.com/nosklo/cemu_utils/issues).

@@ -27,11 +27,10 @@ The tool is fully automated, all you have to do is run it. Since it calls cemu.e
 
 Here's the sequence of operations when you run the tool:
 * The first time the tool runs, a backup of your existing graphic packs will be created in the folder `graphicPacks_old`.
-* The graphicPacks folder will be completely deleted.
 * A download will start to get the latest graphic packs community zip from the repository.
   * If a file already exists with the correct name, it will be used instead and no download will occur.
   * During the download, a progress bar will appear and if you close it the download will be cancelled.
-* It will then unpack all packs that can be used with the games you have played.
+* The existing `graphicPacks` folder will be completely deleted, and the tool will unpack all packs that can be used with the games you have played from the new zip.
 * After unpacking, the downloaded zip file will be automatically deleted.
 * The tool will then call cemu.exe for you.
 * Next time you run the tool, it will do nothing if nothing changed, and call cemu.exe directly. If something changed it will do a new unpack of the zip.

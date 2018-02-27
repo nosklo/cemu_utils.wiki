@@ -78,7 +78,7 @@ These are the recognized keys:
 * **gameid_list**: List of last detected games. If this changes it triggers a new unpack.
 * **update_gameid_list**: If you set this to false, it will stop detecting your games every time, and will only unpack the games listed in the `gameid_list` setting above. Default: false.
 * **exec_cemu**: Set this to `false` to prevent cemu.exe to be executed at the end. Default: true
-* **extra_params**: You can define extra parameters to be passed to cemu.exe here. Example: `['-nolegacy']`. Default: empty `[]`
+* **extra_params**: You can define extra parameters to be passed to cemu.exe here. Example: `["-nolegacy"]`. Default: empty `[]`
 * **fullscreen**: Automatically add the fullscreen flag `-f` when running a game. Default: true
 
 ## Command-line parameters:
